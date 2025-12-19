@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+.header {
+  background: white;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.feed {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.post {
+  background: white;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.post img {
+  width: 100%;
+  height: auto;
+}
